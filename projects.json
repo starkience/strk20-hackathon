@@ -622,7 +622,7 @@
     },
     "status": "building",
     "pushed_at": "2026-11-19T06:01:36Z",
-    "stars": 4,
+    "stars": 3,
     "builders": [
       {
         "login": "PoulavBhowmick03",
@@ -7397,135 +7397,6 @@
     },
     "assessment": null,
     "star_evidence": "1 contract deployed, Cairo in the repository"
-  },
-  {
-    "slug": "wotta",
-    "name": "Wotta",
-    "one_liner": "Pay anyone, from any chain, to an @handle or email - and let them receive privately on Starknet.",
-    "category": "Payments",
-    "repo_url": "https://github.com/wurli-sh/wotta-strk",
-    "demo_url": "https://wotta.vercel.app",
-    "demo_video": "https://youtu.be/XTQVdcPE76s",
-    "x_handle": "",
-    "inspired_by": "IDEA-09",
-    "affiliation": "",
-    "starred": false,
-    "star_reason": "",
-    "contracts": [
-      {
-        "address": "0x24a2c1a79b97794ed4d143ff0f6f5b05b3569832c85957aa10bc7c3dcc000fd",
-        "network": "unknown"
-      },
-      {
-        "address": "0x656a3300531b45f559e51120b0cb9bcea8c6c4e626ebef6c46c184da08c0a06",
-        "network": "unknown"
-      },
-      {
-        "address": "0x41a7424a3779e15d68f7a1da96b7cf95a196563bcfc3ff81eeb8735c4368f0c",
-        "network": "unknown"
-      },
-      {
-        "address": "0x4ee621484a3dfda3976b5fd37749e50727a7697296a46fbd0fd81c4d42dfe38",
-        "network": "unknown"
-      }
-    ],
-    "transactions": [
-      {
-        "hash": "0x039175568da9522eb3f25867bf6d836ef02e9173cb52fe774e7f3caca2209b86",
-        "ok": false,
-        "pool": false,
-        "mine": false,
-        "note": "not found on mainnet"
-      },
-      {
-        "hash": "0x069f98e913567d0645c12012064d2228a99b52d949b38decb81bc3c0c59cbd32",
-        "ok": false,
-        "pool": false,
-        "mine": false,
-        "note": "not found on mainnet"
-      },
-      {
-        "hash": "0x051421173311ac72fb25cb19e97b82058484ff1fe53b3e3a5b7ee844aeb0d1fd",
-        "ok": false,
-        "pool": false,
-        "mine": false,
-        "note": "not found on mainnet"
-      }
-    ],
-    "verified_txs": 0,
-    "requirements": {
-      "demo": true,
-      "video": true,
-      "mainnet": false
-    },
-    "status": "building",
-    "pushed_at": "2026-09-07T22:12:15Z",
-    "stars": 0,
-    "builders": [
-      {
-        "login": "wurli-sh",
-        "name": "wurli-sh",
-        "avatar_url": "https://avatars.githubusercontent.com/u/261630289?v=4"
-      }
-    ],
-    "agents": [
-      {
-        "family": "Cursor",
-        "name": "Cursor",
-        "avatar_url": "",
-        "commits": 120
-      }
-    ],
-    "active_days": [
-      "2026-08-20",
-      "2026-08-22",
-      "2026-08-24",
-      "2026-08-31",
-      "2026-09-04",
-      "2026-09-05",
-      "2026-09-06",
-      "2026-09-07"
-    ],
-    "head_sha": "638821aa4d34198382d24c3e1ffd3c8337f0a45c",
-    "readme_hash": "7474e890dc0dbe0e",
-    "desc_v6": true,
-    "summary": "Send USDC from any chain to an @handle or email and claim privately on Starknet.",
-    "description_long": "Wotta allows users to send USDC to an @handle or email instead of an address, simplifying cross-chain payments. It resolves recipients through an API, creates claim commitments in the browser, and securely delivers the payment alongside an encrypted note. Transactions are settled privately on Starknet Mainnet, with options to earn on Vesu using the STRK20 private pool.",
-    "latest_push": "Fixed double-submit guard and scoped Earn reveal to the active tab.",
-    "tooling": [
-      {
-        "label": "starknet.js",
-        "live": false,
-        "stack": false
-      },
-      {
-        "label": "TypeScript",
-        "live": false,
-        "stack": false
-      },
-      {
-        "label": "Cairo",
-        "live": false,
-        "stack": false
-      },
-      {
-        "label": "Starknet Foundry",
-        "live": false,
-        "stack": false
-      }
-    ],
-    "has_readme": true,
-    "additions": 19,
-    "deletions": 512,
-    "churn_pct": 1.4,
-    "sprint": {
-      "pushes": 139,
-      "additions": 19993,
-      "deletions": 0,
-      "computed": 3
-    },
-    "assessment": null,
-    "star_evidence": "4 contracts deployed, Cairo in the repository"
   },
   {
     "slug": "blackbox-protocol",
@@ -21484,6 +21355,68 @@
       "pushes": 75,
       "additions": 25665,
       "deletions": 41,
+      "computed": 3
+    },
+    "assessment": null,
+    "star_evidence": ""
+  },
+  {
+    "slug": "wotta",
+    "name": "Wotta",
+    "one_liner": "Pay anyone, from any chain, to an @handle or email - and let them receive privately on Starknet.",
+    "category": "Payments",
+    "repo_url": "https://github.com/wurli-sh/wotta-strk",
+    "demo_url": "",
+    "demo_video": "",
+    "x_handle": "",
+    "inspired_by": "IDEA-09",
+    "affiliation": "",
+    "starred": false,
+    "star_reason": "",
+    "contracts": [],
+    "transactions": [],
+    "verified_txs": 0,
+    "requirements": {
+      "demo": false,
+      "video": false,
+      "mainnet": false
+    },
+    "status": "building",
+    "pushed_at": null,
+    "stars": 0,
+    "builders": [
+      {
+        "login": "wurli-sh",
+        "name": "wurli",
+        "avatar_url": "https://avatars.githubusercontent.com/u/261630289?v=4"
+      }
+    ],
+    "agents": [],
+    "active_days": [
+      "2026-08-20",
+      "2026-08-22",
+      "2026-08-24",
+      "2026-08-31",
+      "2026-09-04",
+      "2026-09-05",
+      "2026-09-06",
+      "2026-09-07"
+    ],
+    "head_sha": null,
+    "readme_hash": "",
+    "desc_v6": true,
+    "churn_pct": 0,
+    "summary": "Pay anyone from any chain to an @handle or email, receiving privately on Starknet.",
+    "description_long": "This project allows users to send payments to any recipient identified by an @handle or email. Recipients receive these payments privately on Starknet.",
+    "latest_push": "",
+    "tooling": [],
+    "has_readme": false,
+    "additions": 0,
+    "deletions": 0,
+    "sprint": {
+      "pushes": 139,
+      "additions": 19993,
+      "deletions": 0,
       "computed": 3
     },
     "assessment": null,
