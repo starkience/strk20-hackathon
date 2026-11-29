@@ -101,7 +101,7 @@
       "mainnet": false
     },
     "status": "building",
-    "pushed_at": "2026-11-27T13:30:17Z",
+    "pushed_at": "2026-11-28T22:09:46Z",
     "stars": 0,
     "builders": [
       {
@@ -144,12 +144,13 @@
       "2026-09-06",
       "2026-09-07"
     ],
-    "head_sha": "915faa84c43a78bb811ebe4513cf921c57b70ce9",
+    "head_sha": "fe2a85f59686fab1e2dd79719da77c3667a52dc5",
     "readme_hash": "72b894827195039c",
     "desc_v6": true,
+    "churn_pct": 0.2,
     "summary": "An AI agent that autonomously pays for verified work without revealing recipient details.",
     "description_long": "Sage autonomously inspects completed tasks, verifies their quality, and decides on payments in USDC from a controlled vault, ensuring privacy for recipients. Built on Starknet, it uses on-chain transactions to execute decisions made by the AI agent, which escrow payments behind commitments to prevent traceability. The system allows for private payouts and operates a feedback loop where funds can be advanced and repaid through verified transactions.",
-    "latest_push": "Added tracking for builder insights and tester notifications.",
+    "latest_push": "Counted page visits by source and provided retest links for testers.",
     "tooling": [
       {
         "label": "get-starknet",
@@ -183,12 +184,11 @@
       }
     ],
     "has_readme": true,
-    "additions": 7135,
-    "deletions": 453,
-    "churn_pct": 2.4,
+    "additions": 497,
+    "deletions": 21,
     "sprint": {
       "pushes": 716,
-      "additions": 15126,
+      "additions": 15132,
       "deletions": 129,
       "computed": 3
     },
@@ -5234,6 +5234,124 @@
     },
     "assessment": null,
     "star_evidence": "3 contracts deployed, Cairo in the repository"
+  },
+  {
+    "slug": "sonicguardian",
+    "name": "SonicGuardian",
+    "one_liner": "A memorable musical secret becomes zero-knowledge human authority on Starknet — recover your key privately via the STRK20 pool without revealing the pattern.",
+    "category": "Other",
+    "repo_url": "https://github.com/thisyearnofear/sonicguardian",
+    "demo_url": "https://sonicguardian.vercel.app",
+    "demo_video": "https://drive.google.com/drive/folders/1tY_M94JgHXsmc4mzxRRIYpoZXPipn-As?usp=share_link",
+    "x_handle": "",
+    "inspired_by": "",
+    "affiliation": "",
+    "starred": false,
+    "star_reason": "",
+    "contracts": [
+      {
+        "address": "0x02b680ba171e40a103739a4af6739ce9b7df2c4cd24ff6c230074af3af8b73de",
+        "network": "unknown"
+      },
+      {
+        "address": "0x04159e043db4260022b55e6390fc7778e58bfa3f4be36d56b0f0310f04ab0e32",
+        "network": "unknown"
+      }
+    ],
+    "transactions": [],
+    "verified_txs": 0,
+    "requirements": {
+      "demo": true,
+      "video": true,
+      "mainnet": false
+    },
+    "status": "building",
+    "pushed_at": "2026-09-08T00:00:18Z",
+    "stars": 0,
+    "builders": [
+      {
+        "login": "mojombo",
+        "name": "thisyearnofear",
+        "avatar_url": "https://avatars.githubusercontent.com/u/1?v=4"
+      },
+      {
+        "login": "thisyearnofear",
+        "name": "thisyearnofear",
+        "avatar_url": "https://avatars.githubusercontent.com/u/74209106?v=4"
+      }
+    ],
+    "agents": [
+      {
+        "family": "Cursor",
+        "name": "Cursor",
+        "avatar_url": "",
+        "commits": 9
+      },
+      {
+        "family": "Devin",
+        "name": "Devin",
+        "avatar_url": "",
+        "commits": 1
+      }
+    ],
+    "active_days": [
+      "2026-08-22",
+      "2026-08-25",
+      "2026-08-26",
+      "2026-09-03",
+      "2026-09-06",
+      "2026-09-07"
+    ],
+    "head_sha": "bbe28734f362dbc8be070c7f1fef10ce2035a7dc",
+    "readme_hash": "19370ae38ee4df8c",
+    "desc_v6": true,
+    "churn_pct": 0.1,
+    "summary": "Memorable music wallet recovery using zero-knowledge proofs.",
+    "description_long": "Sonic Guardian allows users to recover their wallets through a memorized musical pattern as part of a multi-factor key recovery system. It uses cryptographic commitments stored on Starknet to ensure no personal data, such as musical patterns, ever touches the blockchain, while enabling verification through acoustic signatures. Key components include a client-side DNA extraction process, Pedersen commitments, and a zero-knowledge proof system for identity verification.",
+    "latest_push": "Filled the Bitcoin address field when Connect wallet selects Bitcoin.",
+    "tooling": [
+      {
+        "label": "get-starknet",
+        "live": false,
+        "stack": false
+      },
+      {
+        "label": "Next.js",
+        "live": false,
+        "stack": false
+      },
+      {
+        "label": "React",
+        "live": false,
+        "stack": false
+      },
+      {
+        "label": "starknet.js",
+        "live": false,
+        "stack": false
+      },
+      {
+        "label": "TypeScript",
+        "live": false,
+        "stack": false
+      },
+      {
+        "label": "Cairo",
+        "live": false,
+        "stack": false
+      }
+    ],
+    "has_readme": true,
+    "additions": 20,
+    "deletions": 1,
+    "sprint": {
+      "pushes": 21,
+      "additions": 13891,
+      "deletions": 5428,
+      "computed": 3
+    },
+    "assessment": null,
+    "star_evidence": "2 contracts deployed, Cairo in the repository"
   },
   {
     "slug": "ownerz",
@@ -21678,66 +21796,6 @@
       "pushes": 57,
       "additions": 23295,
       "deletions": 176,
-      "computed": 3
-    },
-    "assessment": null,
-    "star_evidence": ""
-  },
-  {
-    "slug": "sonicguardian",
-    "name": "SonicGuardian",
-    "one_liner": "A memorable musical secret becomes zero-knowledge human authority on Starknet — recover your key privately via the STRK20 pool without revealing the pattern.",
-    "category": "Other",
-    "repo_url": "https://github.com/thisyearnofear/sonicguardian",
-    "demo_url": "",
-    "demo_video": "",
-    "x_handle": "",
-    "inspired_by": "",
-    "affiliation": "",
-    "starred": false,
-    "star_reason": "",
-    "contracts": [],
-    "transactions": [],
-    "verified_txs": 0,
-    "requirements": {
-      "demo": false,
-      "video": false,
-      "mainnet": false
-    },
-    "status": "building",
-    "pushed_at": null,
-    "stars": 0,
-    "builders": [
-      {
-        "login": "thisyearnofear",
-        "name": "thisyearnofear",
-        "avatar_url": "https://github.com/thisyearnofear.png"
-      }
-    ],
-    "agents": [],
-    "active_days": [
-      "2026-08-22",
-      "2026-08-25",
-      "2026-08-26",
-      "2026-09-03",
-      "2026-09-06",
-      "2026-09-07"
-    ],
-    "head_sha": null,
-    "readme_hash": "",
-    "desc_v6": true,
-    "churn_pct": 0,
-    "summary": "Recover a key privately using a musical secret and zero-knowledge proof.",
-    "description_long": "This project allows users to recover a key privately based on a musical secret, applying zero-knowledge proof technology for human authority. It operates on Starknet and involves the STRK20 privacy pool to ensure that the pattern remains unrevealed.",
-    "latest_push": "",
-    "tooling": [],
-    "has_readme": false,
-    "additions": 0,
-    "deletions": 0,
-    "sprint": {
-      "pushes": 21,
-      "additions": 13891,
-      "deletions": 5428,
       "computed": 3
     },
     "assessment": null,
