@@ -6008,7 +6008,6 @@
     "head_sha": "2dcc4a503f1919195b2687aa91f489ca4e4fb10d",
     "readme_hash": "199c3211f2247465",
     "desc_v6": true,
-    "churn_pct": 0,
     "summary": "Private prediction markets with secure agent-driven trading.",
     "description_long": "Veilcast is a parimutuel prediction market where trading amounts are public for honest odds, while identities remain private to ensure integrity. It features a browser wallet and a headless runtime trading on the same contract, allowing users to delegate execution without losing custody of their funds, as the contract restricts the agent's mandate to close positions. Built using Cairo and TypeScript, it includes agent capabilities for autonomous interactions and implements dual resolution through oracles and juror committees.",
     "latest_push": "Fixed agent RPC and added video reveal hooks in strk20.json.",
@@ -6052,6 +6051,7 @@
     "has_readme": true,
     "additions": 1,
     "deletions": 1,
+    "churn_pct": 0,
     "sprint": {
       "pushes": 57,
       "additions": 23741,
