@@ -101,7 +101,7 @@
       "mainnet": false
     },
     "status": "building",
-    "pushed_at": "2026-12-02T02:24:16Z",
+    "pushed_at": "2026-12-03T06:33:06Z",
     "stars": 0,
     "builders": [
       {
@@ -113,7 +113,7 @@
     "agents": [
       {
         "family": "Claude",
-        "name": "Claude Fable 5.2",
+        "name": "Claude Opus 5.5",
         "avatar_url": "",
         "commits": 651
       }
@@ -144,13 +144,13 @@
       "2026-09-06",
       "2026-09-07"
     ],
-    "head_sha": "2b38e39b82473c0b7ecbb93fce44019734e00755",
+    "head_sha": "82a10aa864b17fb21a295c86afff9f2f789bc9c7",
     "readme_hash": "72b894827195039c",
     "desc_v6": true,
-    "churn_pct": 0.4,
+    "churn_pct": 1.4,
     "summary": "An AI agent that autonomously pays for verified work without revealing recipient details.",
     "description_long": "Sage autonomously inspects completed tasks, verifies their quality, and decides on payments in USDC from a controlled vault, ensuring privacy for recipients. Built on Starknet, it uses on-chain transactions to execute decisions made by the AI agent, which escrow payments behind commitments to prevent traceability. The system allows for private payouts and operates a feedback loop where funds can be advanced and repaid through verified transactions.",
-    "latest_push": "Implemented token purchase on Solana launchpad and validated on-chain.",
+    "latest_push": "Added a local preview for the launch job's signing step.",
     "tooling": [
       {
         "label": "get-starknet",
@@ -184,11 +184,11 @@
       }
     ],
     "has_readme": true,
-    "additions": 1359,
-    "deletions": 15,
+    "additions": 4281,
+    "deletions": 229,
     "sprint": {
       "pushes": 716,
-      "additions": 15153,
+      "additions": 15185,
       "deletions": 129,
       "computed": 3
     },
@@ -12982,7 +12982,7 @@
     },
     "status": "building",
     "pushed_at": "2026-08-31T18:37:52Z",
-    "stars": 0,
+    "stars": 1,
     "builders": [
       {
         "login": "Shijas786",
@@ -21397,13 +21397,7 @@
     "status": "building",
     "pushed_at": null,
     "stars": 0,
-    "builders": [
-      {
-        "login": "okhaimie-dev",
-        "name": "okhai",
-        "avatar_url": "https://avatars.githubusercontent.com/u/57156589?v=4"
-      }
-    ],
+    "builders": [],
     "agents": [],
     "active_days": [],
     "head_sha": null,
