@@ -1,5 +1,156 @@
 [
   {
+    "slug": "evertrust-protocol",
+    "name": "EverTrust Protocol",
+    "one_liner": "Confidential digital wealth succession and dead man's switch on Starknet powered by STRK20 shielded notes.",
+    "category": "Other",
+    "repo_url": "https://github.com/sandman-sh/EverTrust-Protocol",
+    "demo_url": "https://evertrust-protocol.vercel.app/",
+    "demo_video": "https://www.youtube.com/watch?v=vDZx0Ixs5eM",
+    "x_handle": "",
+    "inspired_by": "",
+    "affiliation": "",
+    "starred": false,
+    "star_reason": "",
+    "contracts": [
+      {
+        "address": "0x040337b1af3c663e86e333bab5a4b28da8d4652a15a69beee2b677776ffe812a",
+        "network": "unknown"
+      },
+      {
+        "address": "0x056a817104ad7544a55873584f3d8fb41a780e5466d152b3e1f12d578e75defb",
+        "network": "unknown"
+      },
+      {
+        "address": "0x07a119e42c26d83a11bf74ca966f63bbbd0509844098ff63f5adef2a4a96",
+        "network": "unknown"
+      }
+    ],
+    "transactions": [
+      {
+        "hash": "0x45acf4bc350c5242d7cf83f0ab5c48edf6c69fbbba8460a807208e8c76f036",
+        "ok": false,
+        "pool": false,
+        "mine": false,
+        "note": "not found on mainnet"
+      },
+      {
+        "hash": "0x65984ec26b903ea1d6dfffcfbb3ce3676a4f3b55a6b50064663b3cf56976cc0",
+        "ok": false,
+        "pool": false,
+        "mine": false,
+        "note": "not found on mainnet"
+      },
+      {
+        "hash": "0x62d10625ff2c628bde33cfd4afa69a50eff7c5815d1ce8aa210bd19e5df7435",
+        "ok": false,
+        "pool": false,
+        "mine": false,
+        "note": "not found on mainnet"
+      },
+      {
+        "hash": "0x25d6e3e251b8a306044c32bf5bfee4cf638bd259af0b9ff6ec6e93446e3ee58",
+        "ok": false,
+        "pool": false,
+        "mine": false,
+        "note": "not found on mainnet"
+      },
+      {
+        "hash": "0x00b6d83f1d7eeb2d3f554960eb168600423ec80d59c21b37b2de3a6353b62ec9",
+        "ok": false,
+        "pool": false,
+        "mine": false,
+        "note": "not found on mainnet"
+      },
+      {
+        "hash": "0x065984ec26b903ea1d6dfffcfbb3ce3676a4f3b55a6b50064663b3cf56976cc0",
+        "ok": false,
+        "pool": false,
+        "mine": false,
+        "note": "not found on mainnet"
+      },
+      {
+        "hash": "0x062d10625ff2c628bde33cfd4afa69a50eff7c5815d1ce8aa210bd19e5df7435",
+        "ok": false,
+        "pool": false,
+        "mine": false,
+        "note": "not found on mainnet"
+      }
+    ],
+    "verified_txs": 0,
+    "requirements": {
+      "demo": true,
+      "video": true,
+      "mainnet": false
+    },
+    "status": "building",
+    "pushed_at": "2026-12-06T15:32:53Z",
+    "stars": 0,
+    "builders": [
+      {
+        "login": "sandman-sh",
+        "name": "Rohit 💫",
+        "avatar_url": "https://avatars.githubusercontent.com/u/147372004?v=4"
+      }
+    ],
+    "agents": [],
+    "active_days": [
+      "2026-08-28",
+      "2026-08-29",
+      "2026-09-07"
+    ],
+    "head_sha": "a6cf164ed0d663284b3197022f2369eed8e8ebfb",
+    "readme_hash": "198bf002b9bc2283",
+    "desc_v6": true,
+    "churn_pct": 50,
+    "summary": "A wealth succession and dead man's switch using a Starknet vault and Ethereum reserve.",
+    "description_long": "EverTrust combines a Starknet heartbeat vault with a Claim Reserve for managing claim expenses, like executor fees, payable in USDC. It features a local watcher for reserve top-ups, linked to an Ethereum Sepolia reserve for verifying swaps. The app is built with Node.js and uses Cairo contracts to facilitate the functionalities.",
+    "latest_push": "Added Starknet-verified Claim Reserve contracts and Claim Readiness Watch.",
+    "tooling": [
+      {
+        "label": "Next.js",
+        "live": false,
+        "stack": false
+      },
+      {
+        "label": "React",
+        "live": false,
+        "stack": false
+      },
+      {
+        "label": "starknet.js",
+        "live": false,
+        "stack": false
+      },
+      {
+        "label": "TypeScript",
+        "live": false,
+        "stack": false
+      },
+      {
+        "label": "Cairo",
+        "live": false,
+        "stack": false
+      },
+      {
+        "label": "Starknet Foundry",
+        "live": false,
+        "stack": false
+      }
+    ],
+    "has_readme": true,
+    "additions": 4943,
+    "deletions": 36,
+    "sprint": {
+      "pushes": 19,
+      "additions": 13361,
+      "deletions": 344,
+      "computed": 3
+    },
+    "assessment": null,
+    "star_evidence": "3 contracts deployed, Cairo in the repository"
+  },
+  {
     "slug": "sage",
     "name": "Sage",
     "one_liner": "An autonomous agent that judges human work and pays for it — addressing each payout to a person rather than a wallet, so someone with no wallet and no gas can still collect, and who was paid stays private.",
@@ -5088,152 +5239,6 @@
       "facts_v2": true
     },
     "star_evidence": "4 contracts deployed, Cairo in the repository"
-  },
-  {
-    "slug": "evertrust-protocol",
-    "name": "EverTrust Protocol",
-    "one_liner": "Confidential digital wealth succession and dead man's switch on Starknet powered by STRK20 shielded notes.",
-    "category": "Other",
-    "repo_url": "https://github.com/sandman-sh/EverTrust-Protocol",
-    "demo_url": "https://evertrust-protocol.vercel.app/",
-    "demo_video": "https://www.youtube.com/watch?v=vDZx0Ixs5eM",
-    "x_handle": "",
-    "inspired_by": "",
-    "affiliation": "",
-    "starred": false,
-    "star_reason": "",
-    "contracts": [
-      {
-        "address": "0x040337b1af3c663e86e333bab5a4b28da8d4652a15a69beee2b677776ffe812a",
-        "network": "unknown"
-      },
-      {
-        "address": "0x056a817104ad7544a55873584f3d8fb41a780e5466d152b3e1f12d578e75defb",
-        "network": "unknown"
-      },
-      {
-        "address": "0x07a119e42c26d83a11bf74ca966f63bbbd0509844098ff63f5adef2a4a96",
-        "network": "unknown"
-      }
-    ],
-    "transactions": [
-      {
-        "hash": "0x45acf4bc350c5242d7cf83f0ab5c48edf6c69fbbba8460a807208e8c76f036",
-        "ok": false,
-        "pool": false,
-        "mine": false,
-        "note": "not found on mainnet"
-      },
-      {
-        "hash": "0x65984ec26b903ea1d6dfffcfbb3ce3676a4f3b55a6b50064663b3cf56976cc0",
-        "ok": false,
-        "pool": false,
-        "mine": false,
-        "note": "not found on mainnet"
-      },
-      {
-        "hash": "0x62d10625ff2c628bde33cfd4afa69a50eff7c5815d1ce8aa210bd19e5df7435",
-        "ok": false,
-        "pool": false,
-        "mine": false,
-        "note": "not found on mainnet"
-      },
-      {
-        "hash": "0x25d6e3e251b8a306044c32bf5bfee4cf638bd259af0b9ff6ec6e93446e3ee58",
-        "ok": false,
-        "pool": false,
-        "mine": false,
-        "note": "not found on mainnet"
-      },
-      {
-        "hash": "0x00b6d83f1d7eeb2d3f554960eb168600423ec80d59c21b37b2de3a6353b62ec9",
-        "ok": false,
-        "pool": false,
-        "mine": false,
-        "note": "not found on mainnet"
-      },
-      {
-        "hash": "0x065984ec26b903ea1d6dfffcfbb3ce3676a4f3b55a6b50064663b3cf56976cc0",
-        "ok": false,
-        "pool": false,
-        "mine": false,
-        "note": "not found on mainnet"
-      },
-      {
-        "hash": "0x062d10625ff2c628bde33cfd4afa69a50eff7c5815d1ce8aa210bd19e5df7435",
-        "ok": false,
-        "pool": false,
-        "mine": false,
-        "note": "not found on mainnet"
-      }
-    ],
-    "verified_txs": 0,
-    "requirements": {
-      "demo": true,
-      "video": true,
-      "mainnet": false
-    },
-    "status": "building",
-    "pushed_at": "2026-09-08T00:33:14Z",
-    "stars": 0,
-    "builders": [
-      {
-        "login": "sandman-sh",
-        "name": "Rohit 💫",
-        "avatar_url": "https://avatars.githubusercontent.com/u/147372004?v=4"
-      }
-    ],
-    "agents": [],
-    "active_days": [
-      "2026-08-28",
-      "2026-08-29",
-      "2026-09-07"
-    ],
-    "head_sha": "403dcc3cb1830560ab73d52d9a4aa31d6e48791c",
-    "readme_hash": "5349a6f0eaf1d59b",
-    "desc_v6": true,
-    "summary": "A digital wealth succession protocol with heartbeat pings and encrypted wills.",
-    "description_long": "EverTrust Protocol preserves digital wealth and manages asset transfer after the owner's incapacitation or death. It uses a vault for shielding assets in the STRK20 Privacy Pool, monitors owner activity with on-chain heartbeat pings, and generates encrypted instructions for beneficiaries. Smart contracts written in Cairo 2.x handle state transitions, commitment verification, and privacy measures during the claims process.",
-    "latest_push": "Added a new contract address to strk20.json.",
-    "tooling": [
-      {
-        "label": "Next.js",
-        "live": false,
-        "stack": false
-      },
-      {
-        "label": "React",
-        "live": false,
-        "stack": false
-      },
-      {
-        "label": "starknet.js",
-        "live": false,
-        "stack": false
-      },
-      {
-        "label": "TypeScript",
-        "live": false,
-        "stack": false
-      },
-      {
-        "label": "Cairo",
-        "live": false,
-        "stack": false
-      }
-    ],
-    "has_readme": true,
-    "additions": 1,
-    "deletions": 0,
-    "churn_pct": 0,
-    "sprint": {
-      "pushes": 19,
-      "additions": 8419,
-      "deletions": 309,
-      "computed": 3
-    },
-    "assessment": null,
-    "star_evidence": "3 contracts deployed, Cairo in the repository"
   },
   {
     "slug": "sonicguardian",
@@ -21397,7 +21402,13 @@
     "status": "building",
     "pushed_at": null,
     "stars": 0,
-    "builders": [],
+    "builders": [
+      {
+        "login": "okhaimie-dev",
+        "name": "umoru",
+        "avatar_url": "https://avatars.githubusercontent.com/u/57156589?v=4"
+      }
+    ],
     "agents": [],
     "active_days": [],
     "head_sha": null,
