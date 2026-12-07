@@ -1,5 +1,142 @@
 [
   {
+    "slug": "yieldstark",
+    "name": "YieldStark",
+    "one_liner": "Private yield on Starknet: shield through the STRK20 pool, lend on Vesu, and stay unlinkable.",
+    "category": "DeFi",
+    "repo_url": "https://github.com/YieldStark/mainnet-v2",
+    "demo_url": "https://app.yieldstark.xyz/",
+    "demo_video": "https://drive.google.com/file/d/1woxmhIVO-PTLANrISll6FbJlJtpCOHDt/view?usp=drive_link",
+    "x_handle": "masterpiece_eth",
+    "inspired_by": "IDEA-16",
+    "affiliation": "",
+    "starred": false,
+    "star_reason": "",
+    "contracts": [
+      {
+        "address": "0x028b49bc7a48b92d06d436d90e889729d7161dfc2fef3f16b674029bf7abc336",
+        "network": "unknown"
+      }
+    ],
+    "transactions": [
+      {
+        "hash": "0x05b0a6432cf33e7fad5fa993c6952cf1080dcd921e2bed54b29adfb2d9db504d",
+        "ok": false,
+        "pool": false,
+        "mine": false,
+        "note": "not found on mainnet"
+      },
+      {
+        "hash": "0x05d6da30cc7aa4a81cf0e8e2aa3ba28bf32ed33e9f27e327a5ee746512a80103",
+        "ok": false,
+        "pool": false,
+        "mine": false,
+        "note": "not found on mainnet"
+      },
+      {
+        "hash": "0x0714344ef95904f338c61b154e1595130fddef550d6afe1bf656e6a9ac9e1674",
+        "ok": false,
+        "pool": false,
+        "mine": false,
+        "note": "not found on mainnet"
+      }
+    ],
+    "verified_txs": 0,
+    "requirements": {
+      "demo": true,
+      "video": true,
+      "mainnet": false
+    },
+    "status": "building",
+    "pushed_at": "2026-12-07T15:05:57Z",
+    "stars": 0,
+    "builders": [
+      {
+        "login": "noah-codesrh",
+        "name": "rhpecker",
+        "avatar_url": "https://avatars.githubusercontent.com/u/292567276?v=4"
+      },
+      {
+        "login": "MakindeAhmed2110",
+        "name": "mankind",
+        "avatar_url": "https://avatars.githubusercontent.com/u/116606669?v=4"
+      },
+      {
+        "login": "JY20",
+        "name": "Jimmy Yan",
+        "avatar_url": "https://avatars.githubusercontent.com/u/43075399?v=4"
+      },
+      {
+        "login": "jimmyyan-lab",
+        "name": "jimmyyan-lab",
+        "avatar_url": "https://avatars.githubusercontent.com/u/254025042?v=4"
+      }
+    ],
+    "agents": [
+      {
+        "family": "Cursor",
+        "name": "Cursor",
+        "avatar_url": "",
+        "commits": 5
+      }
+    ],
+    "active_days": [
+      "2026-08-20",
+      "2026-08-30",
+      "2026-09-01"
+    ],
+    "head_sha": "87764c68dd0a0d15596db99d95db88f053fc61b0",
+    "readme_hash": "e177246e019044fe",
+    "desc_v6": true,
+    "summary": "A privacy-focused yield optimization tool for DeFi on Starknet.",
+    "description_long": "YieldStark V2 enables users to optimize yield while maintaining privacy on Starknet. It includes features like shielding and unshielding assets, private lending via Vesu, note-to-note transfers, and private swaps with a public/private toggle for yield pools. Built with React, Zustand, and starknet.js, the project integrates with Vesu Protocol, AVNU, and TrovesFi, utilizing the STRK20 privacy pool for enhanced anonymity.",
+    "latest_push": "Migrated the database to Supabase with GitHub Actions for deployment.",
+    "tooling": [
+      {
+        "label": "AVNU",
+        "live": true,
+        "stack": true
+      },
+      {
+        "label": "get-starknet",
+        "live": false,
+        "stack": false
+      },
+      {
+        "label": "React",
+        "live": false,
+        "stack": false
+      },
+      {
+        "label": "starknet.js",
+        "live": false,
+        "stack": false
+      },
+      {
+        "label": "TypeScript",
+        "live": false,
+        "stack": false
+      },
+      {
+        "label": "Vite",
+        "live": false,
+        "stack": false
+      }
+    ],
+    "has_readme": true,
+    "additions": 229,
+    "deletions": 6,
+    "churn_pct": 1.6,
+    "sprint": {
+      "pushes": 11,
+      "additions": 5774,
+      "deletions": 15190,
+      "computed": 3
+    },
+    "assessment": null,
+    "star_evidence": "1 contract deployed"
+  },
+  {
     "slug": "stake-wars",
     "name": "Stake Wars",
     "one_liner": "Persistent onchain strategy game with private Vickrey Beacon auctions: bids stay sealed until settlement through STRK20.",
@@ -82,7 +219,6 @@
     "head_sha": "1d07e28b7821b9d3defbc57260c3f657f02587b2",
     "readme_hash": "7c6ca5c655d16584",
     "desc_v6": true,
-    "churn_pct": 2.4,
     "summary": "A non-custodial strategy game with territory control and open auctions.",
     "description_long": "Players delegate STRK to capture and defend Sectors in a territory battle without creating a separate game token. The system includes a web application, game API, and Dojo contracts, utilizing React, Go, and Cairo. It features a Beacon billboard where bids for controlling the Beacon are placed in open ascending auctions.",
     "latest_push": "Verified Survivor to run in a background queue and set death clip size limit.",
@@ -96,6 +232,7 @@
     "has_readme": true,
     "additions": 1668,
     "deletions": 238,
+    "churn_pct": 2.4,
     "sprint": {
       "pushes": 144,
       "additions": 40062,
@@ -1062,143 +1199,6 @@
     },
     "assessment": null,
     "star_evidence": "1 contract deployed, Cairo in the repository"
-  },
-  {
-    "slug": "yieldstark",
-    "name": "YieldStark",
-    "one_liner": "Private yield on Starknet: shield through the STRK20 pool, lend on Vesu, and stay unlinkable.",
-    "category": "DeFi",
-    "repo_url": "https://github.com/YieldStark/mainnet-v2",
-    "demo_url": "https://app.yieldstark.xyz/",
-    "demo_video": "https://drive.google.com/file/d/1woxmhIVO-PTLANrISll6FbJlJtpCOHDt/view?usp=drive_link",
-    "x_handle": "masterpiece_eth",
-    "inspired_by": "IDEA-16",
-    "affiliation": "",
-    "starred": false,
-    "star_reason": "",
-    "contracts": [
-      {
-        "address": "0x028b49bc7a48b92d06d436d90e889729d7161dfc2fef3f16b674029bf7abc336",
-        "network": "unknown"
-      }
-    ],
-    "transactions": [
-      {
-        "hash": "0x05b0a6432cf33e7fad5fa993c6952cf1080dcd921e2bed54b29adfb2d9db504d",
-        "ok": false,
-        "pool": false,
-        "mine": false,
-        "note": "not found on mainnet"
-      },
-      {
-        "hash": "0x05d6da30cc7aa4a81cf0e8e2aa3ba28bf32ed33e9f27e327a5ee746512a80103",
-        "ok": false,
-        "pool": false,
-        "mine": false,
-        "note": "not found on mainnet"
-      },
-      {
-        "hash": "0x0714344ef95904f338c61b154e1595130fddef550d6afe1bf656e6a9ac9e1674",
-        "ok": false,
-        "pool": false,
-        "mine": false,
-        "note": "not found on mainnet"
-      }
-    ],
-    "verified_txs": 0,
-    "requirements": {
-      "demo": true,
-      "video": true,
-      "mainnet": false
-    },
-    "status": "building",
-    "pushed_at": "2026-11-11T22:18:56Z",
-    "stars": 0,
-    "builders": [
-      {
-        "login": "noah-codesrh",
-        "name": "rhpecker",
-        "avatar_url": "https://avatars.githubusercontent.com/u/292567276?v=4"
-      },
-      {
-        "login": "MakindeAhmed2110",
-        "name": "mankind",
-        "avatar_url": "https://avatars.githubusercontent.com/u/116606669?v=4"
-      },
-      {
-        "login": "JY20",
-        "name": "Jimmy Yan",
-        "avatar_url": "https://avatars.githubusercontent.com/u/43075399?v=4"
-      },
-      {
-        "login": "jimmyyan-lab",
-        "name": "jimmyyan-lab",
-        "avatar_url": "https://avatars.githubusercontent.com/u/254025042?v=4"
-      }
-    ],
-    "agents": [
-      {
-        "family": "Cursor",
-        "name": "Cursor",
-        "avatar_url": "",
-        "commits": 5
-      }
-    ],
-    "active_days": [
-      "2026-08-20",
-      "2026-08-30",
-      "2026-09-01"
-    ],
-    "head_sha": "87764c68dd0a0d15596db99d95db88f053fc61b0",
-    "readme_hash": "e177246e019044fe",
-    "desc_v6": true,
-    "summary": "A privacy-focused yield optimization tool for DeFi on Starknet.",
-    "description_long": "YieldStark V2 enables users to optimize yield while maintaining privacy on Starknet. It includes features like shielding and unshielding assets, private lending via Vesu, note-to-note transfers, and private swaps with a public/private toggle for yield pools. Built with React, Zustand, and starknet.js, the project integrates with Vesu Protocol, AVNU, and TrovesFi, utilizing the STRK20 privacy pool for enhanced anonymity.",
-    "latest_push": "Migrated the database to Supabase with GitHub Actions for deployment.",
-    "tooling": [
-      {
-        "label": "AVNU",
-        "live": true,
-        "stack": true
-      },
-      {
-        "label": "get-starknet",
-        "live": false,
-        "stack": false
-      },
-      {
-        "label": "React",
-        "live": false,
-        "stack": false
-      },
-      {
-        "label": "starknet.js",
-        "live": false,
-        "stack": false
-      },
-      {
-        "label": "TypeScript",
-        "live": false,
-        "stack": false
-      },
-      {
-        "label": "Vite",
-        "live": false,
-        "stack": false
-      }
-    ],
-    "has_readme": true,
-    "additions": 229,
-    "deletions": 6,
-    "churn_pct": 1.6,
-    "sprint": {
-      "pushes": 11,
-      "additions": 5774,
-      "deletions": 15190,
-      "computed": 3
-    },
-    "assessment": null,
-    "star_evidence": "1 contract deployed"
   },
   {
     "slug": "client",
