@@ -102,7 +102,6 @@
     "head_sha": "a6cf164ed0d663284b3197022f2369eed8e8ebfb",
     "readme_hash": "198bf002b9bc2283",
     "desc_v6": true,
-    "churn_pct": 50,
     "summary": "A wealth succession and dead man's switch using a Starknet vault and Ethereum reserve.",
     "description_long": "EverTrust combines a Starknet heartbeat vault with a Claim Reserve for managing claim expenses, like executor fees, payable in USDC. It features a local watcher for reserve top-ups, linked to an Ethereum Sepolia reserve for verifying swaps. The app is built with Node.js and uses Cairo contracts to facilitate the functionalities.",
     "latest_push": "Added Starknet-verified Claim Reserve contracts and Claim Readiness Watch.",
@@ -141,6 +140,7 @@
     "has_readme": true,
     "additions": 4943,
     "deletions": 36,
+    "churn_pct": 50,
     "sprint": {
       "pushes": 19,
       "additions": 13361,
