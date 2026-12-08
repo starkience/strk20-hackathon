@@ -48,7 +48,7 @@
       "mainnet": false
     },
     "status": "building",
-    "pushed_at": "2026-12-07T15:05:57Z",
+    "pushed_at": "2026-12-08T00:22:25Z",
     "stars": 0,
     "builders": [
       {
@@ -85,12 +85,13 @@
       "2026-08-30",
       "2026-09-01"
     ],
-    "head_sha": "87764c68dd0a0d15596db99d95db88f053fc61b0",
-    "readme_hash": "e177246e019044fe",
+    "head_sha": "14cf321210e078460ea2b789255bab9f9ba12fbf",
+    "readme_hash": "3e9d43e6887c7e8d",
     "desc_v6": true,
-    "summary": "A privacy-focused yield optimization tool for DeFi on Starknet.",
-    "description_long": "YieldStark V2 enables users to optimize yield while maintaining privacy on Starknet. It includes features like shielding and unshielding assets, private lending via Vesu, note-to-note transfers, and private swaps with a public/private toggle for yield pools. Built with React, Zustand, and starknet.js, the project integrates with Vesu Protocol, AVNU, and TrovesFi, utilizing the STRK20 privacy pool for enhanced anonymity.",
-    "latest_push": "Migrated the database to Supabase with GitHub Actions for deployment.",
+    "churn_pct": 37.4,
+    "summary": "A private yield optimization tool with lending, swapping, and note transfers.",
+    "description_long": "YieldStark V2 allows users to optimize yields privately by providing features like shielded lending on Vesu, private note-to-note transfers, and AVNU swaps for shielded assets. Built using React and Starknet React, it integrates with the STRK20 privacy pool for private asset management, while keeping the viewing keys secure in the Ready wallet. The application includes a dashboard for users to manage their assets and execute transactions while maintaining privacy.",
+    "latest_push": "Fixed RPC proxy issues and added a daily production database check.",
     "tooling": [
       {
         "label": "AVNU",
@@ -124,13 +125,12 @@
       }
     ],
     "has_readme": true,
-    "additions": 229,
-    "deletions": 6,
-    "churn_pct": 1.6,
+    "additions": 4446,
+    "deletions": 1510,
     "sprint": {
       "pushes": 11,
-      "additions": 5774,
-      "deletions": 15190,
+      "additions": 7205,
+      "deletions": 13685,
       "computed": 3
     },
     "assessment": null,
