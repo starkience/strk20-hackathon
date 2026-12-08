@@ -88,7 +88,6 @@
     "head_sha": "14cf321210e078460ea2b789255bab9f9ba12fbf",
     "readme_hash": "3e9d43e6887c7e8d",
     "desc_v6": true,
-    "churn_pct": 37.4,
     "summary": "A private yield optimization tool with lending, swapping, and note transfers.",
     "description_long": "YieldStark V2 allows users to optimize yields privately by providing features like shielded lending on Vesu, private note-to-note transfers, and AVNU swaps for shielded assets. Built using React and Starknet React, it integrates with the STRK20 privacy pool for private asset management, while keeping the viewing keys secure in the Ready wallet. The application includes a dashboard for users to manage their assets and execute transactions while maintaining privacy.",
     "latest_push": "Fixed RPC proxy issues and added a daily production database check.",
@@ -127,6 +126,7 @@
     "has_readme": true,
     "additions": 4446,
     "deletions": 1510,
+    "churn_pct": 37.4,
     "sprint": {
       "pushes": 11,
       "additions": 7205,
@@ -16397,117 +16397,6 @@
     "star_evidence": "Cairo in the repository"
   },
   {
-    "slug": "veilos",
-    "name": "veilos",
-    "one_liner": "",
-    "category": "Infra",
-    "repo_url": "https://github.com/Investorquab/veilos",
-    "demo_url": "https://veilos.vercel.app/",
-    "demo_video": "",
-    "x_handle": "",
-    "inspired_by": "",
-    "affiliation": "",
-    "starred": false,
-    "star_reason": "",
-    "contracts": [],
-    "transactions": [
-      {
-        "hash": "0x323c643f5176f4222b91e57969ac7f1449b616a012a0bf2a36f310d29abf585",
-        "ok": false,
-        "pool": false,
-        "mine": false,
-        "note": "not found on mainnet"
-      },
-      {
-        "hash": "0x7be89fcebfa155e9d43683e13877ab1f14aabb66ecf10beef1ad3a90a99e4ed",
-        "ok": false,
-        "pool": false,
-        "mine": false,
-        "note": "not found on mainnet"
-      },
-      {
-        "hash": "0x742d066f0d903bb583f0e706ba1ec3d9cb52d3dd051fa44df7d981b598d7474",
-        "ok": false,
-        "pool": false,
-        "mine": false,
-        "note": "not found on mainnet"
-      }
-    ],
-    "verified_txs": 0,
-    "requirements": {
-      "demo": true,
-      "video": false,
-      "mainnet": false
-    },
-    "status": "building",
-    "pushed_at": "2026-08-25T22:44:38Z",
-    "stars": 0,
-    "builders": [
-      {
-        "login": "Investorquab",
-        "name": "quabnation",
-        "avatar_url": "https://avatars.githubusercontent.com/u/178304763?v=4"
-      }
-    ],
-    "agents": [],
-    "active_days": [
-      "2026-08-19",
-      "2026-08-23",
-      "2026-08-24",
-      "2026-08-25"
-    ],
-    "head_sha": "258ad7567e5c823fb0f51073cbbd08b17ae637ff",
-    "readme_hash": "d257771eab327aca",
-    "desc_v6": true,
-    "summary": "A dapp for measuring privacy in STRK20 transactions with real-time data insights.",
-    "description_long": "VeilOS shields, transfers, and unshields STRK through the STRK20 privacy pool, displaying public data about each action in real-time. It uses ZK-STARK proofs for encrypted notes, ensuring sender, receiver, and amount remain obscured inside the pool, while deposit and withdrawal amounts are publicly visible. Built with Next.js, React, and TypeScript, the application includes a Privacy Lens panel that shows relevant metrics sourced from Starkscan's Privacy Pool API.",
-    "latest_push": "Fixed silent hangs and gaps, added a third-party integration demo.",
-    "tooling": [
-      {
-        "label": "get-starknet",
-        "live": false,
-        "stack": false
-      },
-      {
-        "label": "Next.js",
-        "live": false,
-        "stack": false
-      },
-      {
-        "label": "React",
-        "live": false,
-        "stack": false
-      },
-      {
-        "label": "starknet.js",
-        "live": false,
-        "stack": false
-      },
-      {
-        "label": "TypeScript",
-        "live": false,
-        "stack": false
-      },
-      {
-        "label": "Cairo",
-        "live": false,
-        "stack": false
-      }
-    ],
-    "has_readme": true,
-    "additions": 6,
-    "deletions": 1,
-    "churn_pct": 0.2,
-    "sprint": {
-      "pushes": 7,
-      "additions": 6382,
-      "deletions": 374,
-      "computed": 3
-    },
-    "assessment": null,
-    "star_evidence": "Cairo in the repository"
-  },
-  {
     "slug": "sealed",
     "name": "Sealed",
     "one_liner": "Sealed-bid, second-price auctions on Starknet with unlinkable bidders and private settlement through STRK20.",
@@ -21865,6 +21754,64 @@
       "pushes": 57,
       "additions": 23295,
       "deletions": 176,
+      "computed": 3
+    },
+    "assessment": null,
+    "star_evidence": ""
+  },
+  {
+    "slug": "veilos",
+    "name": "veilos",
+    "one_liner": "",
+    "category": "Infra",
+    "repo_url": "https://github.com/Investorquab/veilos",
+    "demo_url": "",
+    "demo_video": "",
+    "x_handle": "",
+    "inspired_by": "",
+    "affiliation": "",
+    "starred": false,
+    "star_reason": "",
+    "contracts": [],
+    "transactions": [],
+    "verified_txs": 0,
+    "requirements": {
+      "demo": false,
+      "video": false,
+      "mainnet": false
+    },
+    "status": "building",
+    "pushed_at": null,
+    "stars": 0,
+    "builders": [
+      {
+        "login": "Investorquab",
+        "name": "quabnation",
+        "avatar_url": "https://avatars.githubusercontent.com/u/178304763?v=4"
+      }
+    ],
+    "agents": [],
+    "active_days": [
+      "2026-08-19",
+      "2026-08-23",
+      "2026-08-24",
+      "2026-08-25"
+    ],
+    "head_sha": null,
+    "readme_hash": "",
+    "desc_v6": true,
+    "churn_pct": 0,
+    "summary": "A dapp for measuring privacy in STRK20 transactions with real-time data insights.",
+    "description_long": "VeilOS shields, transfers, and unshields STRK through the STRK20 privacy pool, displaying public data about each action in real-time. It uses ZK-STARK proofs for encrypted notes, ensuring sender, receiver, and amount remain obscured inside the pool, while deposit and withdrawal amounts are publicly visible. Built with Next.js, React, and TypeScript, the application includes a Privacy Lens panel that shows relevant metrics sourced from Starkscan's Privacy Pool API.",
+    "latest_push": "",
+    "tooling": [],
+    "has_readme": false,
+    "additions": 0,
+    "deletions": 0,
+    "sprint": {
+      "pushes": 7,
+      "additions": 6382,
+      "deletions": 374,
       "computed": 3
     },
     "assessment": null,
