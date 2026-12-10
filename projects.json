@@ -17083,92 +17083,6 @@
     "star_evidence": ""
   },
   {
-    "slug": "georush",
-    "name": "GeoRush",
-    "one_liner": "Real Life AirDrops",
-    "category": "Other",
-    "repo_url": "https://github.com/inline-arc/GeoRush",
-    "demo_url": "",
-    "demo_video": "",
-    "x_handle": "",
-    "inspired_by": "",
-    "affiliation": "",
-    "starred": false,
-    "star_reason": "",
-    "contracts": [],
-    "transactions": [],
-    "verified_txs": 0,
-    "requirements": {
-      "demo": false,
-      "video": false,
-      "mainnet": false
-    },
-    "status": "building",
-    "pushed_at": "2026-08-23T16:52:09Z",
-    "stars": 0,
-    "builders": [
-      {
-        "login": "inline-arc",
-        "name": "inline-arc",
-        "avatar_url": "https://avatars.githubusercontent.com/u/104635627?v=4"
-      }
-    ],
-    "agents": [],
-    "active_days": [
-      "2026-08-16",
-      "2026-08-17",
-      "2026-08-18",
-      "2026-08-19",
-      "2026-08-20",
-      "2026-08-23"
-    ],
-    "head_sha": "e971bfcb7b7bcb9edb42ffcc39aca3fea464591a",
-    "readme_hash": "72d92655f8640580",
-    "desc_v6": true,
-    "summary": "Navigate to target zones in a location-based game to earn rewards.",
-    "description_long": "GeoRush is a location-based focus game where players stake funds, navigate to specific target zones on a map, and earn rewards upon session completion. It is built with an Expo/React Native mobile app, featuring a terminal-style map UI, a Cairo escrow contract for managing staked sessions, and a server relay for wallet connections. The core of the project is the BlitzEscrow contract, which allows users to securely claim their stakes while maintaining privacy through the STRK20 mechanism.",
-    "latest_push": "Added multiple skill documents and their corresponding YAML files.",
-    "tooling": [
-      {
-        "label": "get-starknet",
-        "live": false,
-        "stack": false
-      },
-      {
-        "label": "React",
-        "live": false,
-        "stack": false
-      },
-      {
-        "label": "starknet.js",
-        "live": false,
-        "stack": false
-      },
-      {
-        "label": "TypeScript",
-        "live": false,
-        "stack": false
-      },
-      {
-        "label": "Cairo",
-        "live": false,
-        "stack": false
-      }
-    ],
-    "has_readme": true,
-    "additions": 6344,
-    "deletions": 1271,
-    "churn_pct": 100,
-    "sprint": {
-      "pushes": 9,
-      "additions": 20853,
-      "deletions": 1302,
-      "computed": 3
-    },
-    "assessment": null,
-    "star_evidence": "Cairo in the repository"
-  },
-  {
     "slug": "strk20-private-pay",
     "name": "strk20-private-pay",
     "one_liner": "A privacy-preserving payment application built on Starknet using STRK20.",
@@ -21262,6 +21176,66 @@
       "pushes": 0,
       "additions": 0,
       "deletions": 0,
+      "computed": 3
+    },
+    "assessment": null,
+    "star_evidence": ""
+  },
+  {
+    "slug": "georush",
+    "name": "georush",
+    "one_liner": "",
+    "category": "Other",
+    "repo_url": "https://github.com/inline-arc/GeoRush",
+    "demo_url": "",
+    "demo_video": "",
+    "x_handle": "",
+    "inspired_by": "",
+    "affiliation": "",
+    "starred": false,
+    "star_reason": "",
+    "contracts": [],
+    "transactions": [],
+    "verified_txs": 0,
+    "requirements": {
+      "demo": false,
+      "video": false,
+      "mainnet": false
+    },
+    "status": "building",
+    "pushed_at": null,
+    "stars": 0,
+    "builders": [
+      {
+        "login": "inline-arc",
+        "name": "Atharv More",
+        "avatar_url": "https://avatars.githubusercontent.com/u/104635627?v=4"
+      }
+    ],
+    "agents": [],
+    "active_days": [
+      "2026-08-16",
+      "2026-08-17",
+      "2026-08-18",
+      "2026-08-19",
+      "2026-08-20",
+      "2026-08-23"
+    ],
+    "head_sha": null,
+    "readme_hash": "",
+    "desc_v6": true,
+    "churn_pct": 0,
+    "summary": "Navigate to target zones in a location-based game to earn rewards.",
+    "description_long": "GeoRush is a location-based focus game where players stake funds, navigate to specific target zones on a map, and earn rewards upon session completion. It is built with an Expo/React Native mobile app, featuring a terminal-style map UI, a Cairo escrow contract for managing staked sessions, and a server relay for wallet connections. The core of the project is the BlitzEscrow contract, which allows users to securely claim their stakes while maintaining privacy through the STRK20 mechanism.",
+    "latest_push": "",
+    "tooling": [],
+    "has_readme": false,
+    "additions": 0,
+    "deletions": 0,
+    "sprint": {
+      "pushes": 9,
+      "additions": 20853,
+      "deletions": 1302,
       "computed": 3
     },
     "assessment": null,
