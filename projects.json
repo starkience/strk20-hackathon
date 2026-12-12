@@ -8793,7 +8793,6 @@
     "head_sha": "433bc895179b7feeac06b186afe9746568a2ae8c",
     "readme_hash": "7f44ea3a511f188c",
     "desc_v6": true,
-    "churn_pct": 1.8,
     "summary": "A privacy-preserving rail for parametric claims settlements on Starknet.",
     "description_long": "Nyalthe enables private payouts for parametric claims such as weather or disaster triggers, ensuring that the proof of payment is public while protecting the claimant's identity. It is built with a series of on-chain transactions: creating a policy, funding a reserve, accepting signed event records, authorizing claims, and settling within the STRK20 privacy pool, where the payout is delivered as a shielded note. The system guarantees that policies are verifiable, while the claimant remains anonymous.",
     "latest_push": "Hardened self-serve policies and allowed users to create and manage their own policies.",
@@ -8837,6 +8836,7 @@
     "has_readme": true,
     "additions": 71,
     "deletions": 18,
+    "churn_pct": 1.8,
     "sprint": {
       "pushes": 71,
       "additions": 10061,
