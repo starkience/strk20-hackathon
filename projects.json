@@ -30,7 +30,7 @@
       "mainnet": false
     },
     "status": "building",
-    "pushed_at": "2026-12-09T00:48:33Z",
+    "pushed_at": "2026-12-13T09:33:08Z",
     "stars": 0,
     "builders": [
       {
@@ -56,12 +56,13 @@
       "2026-09-04",
       "2026-09-07"
     ],
-    "head_sha": "044848e7f11cdac577b7e60360213ba4cd49dcf9",
+    "head_sha": "d60036f9a3854d7b5e830c916bab9aeb5a004074",
     "readme_hash": "ff52103f3ad684b4",
     "desc_v6": true,
+    "churn_pct": 0.2,
     "summary": "Prices privacy and executes fee-aware tranche scheduling for private yield.",
     "description_long": "Rhizome computes the cost of unlinkability for privacy transactions on Starknet and automates the execution of those strategies. It reads live fees, analyzes deposit and withdrawal events, calculates optimal tranche counts for meaningful unlinkability, and manages the timing of transactions through its own anonymizer contract. The implementation ensures payments are made in STRK and reflects accurate fee structures from ongoing transactions.",
-    "latest_push": "Added per-tx evidence objects and a demo video in strk20.json.",
+    "latest_push": "Applied non-major npm audit fixes for zod, source-map-js, and vite.",
     "tooling": [
       {
         "label": "get-starknet",
@@ -90,13 +91,12 @@
       }
     ],
     "has_readme": true,
-    "additions": 25,
-    "deletions": 7,
-    "churn_pct": 0.3,
+    "additions": 10,
+    "deletions": 10,
     "sprint": {
       "pushes": 110,
-      "additions": 13767,
-      "deletions": 36,
+      "additions": 13770,
+      "deletions": 39,
       "computed": 3
     },
     "assessment": null,
