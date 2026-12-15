@@ -48,7 +48,7 @@
       "mainnet": false
     },
     "status": "building",
-    "pushed_at": "2026-12-14T13:34:21Z",
+    "pushed_at": "2026-12-15T13:24:22Z",
     "stars": 2,
     "builders": [
       {
@@ -79,13 +79,13 @@
       "2026-09-04",
       "2026-09-07"
     ],
-    "head_sha": "a5d4a90a15a00b83c68827be610f99c95202b927",
+    "head_sha": "e0a8a58415fa322c573b315cb7d0805191145520",
     "readme_hash": "7c6ca5c655d16584",
     "desc_v6": true,
-    "churn_pct": 0.7,
+    "churn_pct": 0,
     "summary": "A non-custodial strategy game with territory control and open auctions.",
     "description_long": "Players delegate STRK to capture and defend Sectors in a territory battle without creating a separate game token. The system includes a web application, game API, and Dojo contracts, utilizing React, Go, and Cairo. It features a Beacon billboard where bids for controlling the Beacon are placed in open ascending auctions.",
-    "latest_push": "Ended the Core Survivors daily prizes after the last funded round.",
+    "latest_push": "Fixed landing prize deadline formatting in survivors service.",
     "tooling": [
       {
         "label": "Cairo",
@@ -94,8 +94,8 @@
       }
     ],
     "has_readme": true,
-    "additions": 488,
-    "deletions": 42,
+    "additions": 14,
+    "deletions": 2,
     "sprint": {
       "pushes": 144,
       "additions": 40060,
