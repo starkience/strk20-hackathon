@@ -122,7 +122,6 @@
     "head_sha": "497b5623b42e7be71fb98ed0013781d98e49eae1",
     "readme_hash": "94786b537710321a",
     "desc_v6": true,
-    "churn_pct": 21.4,
     "summary": "Generate one-time passes based on verified STRK20 pool activity for different wallets.",
     "description_long": "Prova Pass lets users turn facts about a wallet's public STRK20 pool activity into a redeemable bearer token. The `ProvaPass` Cairo contract verifies the attester's signature and ensures that tokens can only be claimed once by a different wallet, without any on-chain link to the qualifying wallet. It is built as a capability layer that reads deposit history and evaluates predicates to create passes for real or test campaigns.",
     "latest_push": "Removed irrelevant AI-tooling and video-production files.",
@@ -166,6 +165,7 @@
     "has_readme": true,
     "additions": 31,
     "deletions": 1382,
+    "churn_pct": 21.4,
     "sprint": {
       "pushes": 87,
       "additions": 227903,
